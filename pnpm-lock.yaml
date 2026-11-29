@@ -212,7 +212,7 @@ importers:
         version: 15.0.0-beta.4(semantic-release@26.0.1(supports-color@7.2.0))(supports-color@7.2.0)
       '@stylistic/eslint-plugin':
         specifier: 6.0.1
-        version: 6.0.1(eslint@10.15.0(supports-color@7.2.0))(oxlint@1.95.0(oxlint-tsgolint@7.0.2008)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1)))
+        version: 6.0.1(eslint@10.15.0(supports-color@7.2.0))(oxlint@1.95.0(oxlint-tsgolint@7.0.2009)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)))
       '@types/node':
         specifier: '>=22'
         version: 26.6.5
@@ -254,16 +254,16 @@ importers:
         version: 9.1.0
       oxlint:
         specifier: 1.95.0
-        version: 1.95.0(oxlint-tsgolint@7.0.2008)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1))
+        version: 1.95.0(oxlint-tsgolint@7.0.2009)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1))
       oxlint-config-decent:
         specifier: 5.0.0
-        version: 5.0.0(023cfca35e9a07b5280a3d742de98405)
+        version: 5.0.0(3c183d1ca94a8aea6079cdc2bdbf02e4)
       oxlint-plugin-eslint:
         specifier: 1.95.0
         version: 1.95.0
       oxlint-tsgolint:
-        specifier: 7.0.2008
-        version: 7.0.2008
+        specifier: 7.0.2009
+        version: 7.0.2009
       pg:
         specifier: 8.23.1
         version: 8.23.1
@@ -281,7 +281,7 @@ importers:
         version: '@typescript/typescript6@6.0.2'
       vite-plus:
         specifier: 1.8.0
-        version: 1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1)
+        version: 1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@26.6.5)(vite@8.3.5(@types/node@26.6.5)(yaml@2.9.1))
@@ -616,33 +616,33 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@oxlint-tsgolint/darwin-arm64@7.0.2008':
-    resolution: {integrity: sha512-RXcQ439KXqspwHtw39825cyFmvrkOa1AA2CnqFNNG0pVJB0FdhpfQZsDLjRc/3Mt/uEG0MWOG50Hl09J2Ra9UA==}
+  '@oxlint-tsgolint/darwin-arm64@7.0.2009':
+    resolution: {integrity: sha512-yPUFODKwEHNvSI54M6samyEAkjwe+Tt+MgPy5k6f2tojZ1YIEufwubkY7B8Ry2EJ3uOBGwO+lrHTfd3d3/LNeg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@oxlint-tsgolint/darwin-x64@7.0.2008':
-    resolution: {integrity: sha512-4FpkHVDF1I4W0Owgsff8rDdf/XVcI9aoqflqyh3JiMCg7zCzWNkB0hfKMNjMDYDAeK/k1CNawAb7Y7mYGr/Xhg==}
+  '@oxlint-tsgolint/darwin-x64@7.0.2009':
+    resolution: {integrity: sha512-D2LJsW2RaIcG3bi0qL3e1VMIx6xEM6xeYaoXBScOCdxsJNkaGTOMfGOgZcTlm8vk2HnsCU4DPS10MgV1PMhxAw==}
     cpu: [x64]
     os: [darwin]
 
-  '@oxlint-tsgolint/linux-arm64@7.0.2008':
-    resolution: {integrity: sha512-CmheyZowc+sbXlZ2ksFrbqR6Mnu+HHheZZKTP3FpDBe64eCp6DzSrjcR2VHRj6mC2UKF1ZO0J8Z1e9Bgji4kKw==}
+  '@oxlint-tsgolint/linux-arm64@7.0.2009':
+    resolution: {integrity: sha512-8rKl7j0naU4pIU7+N5hk3S6TLqQLP46LLnNcj5x5P2eDEjL8CpBsWMmuEB/NdYKV3R8CQ/RZuO8dr8TXXvvLmg==}
     cpu: [arm64]
     os: [linux]
 
-  '@oxlint-tsgolint/linux-x64@7.0.2008':
-    resolution: {integrity: sha512-7by4bup5rF9q7i19G6zPDXgywBi3tFB6jGzefoc/BfleNS0Q/eleYpD2SDLmsXzN2hFpDrfAskx7H0WnUtKbtQ==}
+  '@oxlint-tsgolint/linux-x64@7.0.2009':
+    resolution: {integrity: sha512-VHD84yifxfJuaDq51SHWxqBfZ7h2JJ1HCvk8nKTOBtWmkFeBBLgh29gHdHrZVitR39FO07mdSatne6VUyCATfQ==}
     cpu: [x64]
     os: [linux]
 
-  '@oxlint-tsgolint/win32-arm64@7.0.2008':
-    resolution: {integrity: sha512-u12UqT/xG64vXclqfe3/7I4j2mWSMZmXsMRBxbgmGfHaEfZUEzxl1QCNyx3TDM5OfsWWKH4dAHJtDRxTAiYA7A==}
+  '@oxlint-tsgolint/win32-arm64@7.0.2009':
+    resolution: {integrity: sha512-2P7oJtofm6NJZ62TaEB89sexWDom0kpExL6ILBKN+F1Vwwrog1vrobeNQqCBwMSZw0kN0Uvfb711xUVidLqv0Q==}
     cpu: [arm64]
     os: [win32]
 
-  '@oxlint-tsgolint/win32-x64@7.0.2008':
-    resolution: {integrity: sha512-Vjev4Ns8rdGa4Tb85ZsBkei0reLa77j3FNJsCKPo2gi5oTPK5O2eN42sim2ewoorgx7JQ3+49YuUKa1d6UKHPw==}
+  '@oxlint-tsgolint/win32-x64@7.0.2009':
+    resolution: {integrity: sha512-DoJefH72ocXA2URCd07or65X0bR0UV1nTaJd6zFL6g3rHW3t4Ob/hsvRFRAPT4N/ufrfGXkcXxOEWUTsh6U5yg==}
     cpu: [x64]
     os: [win32]
 
@@ -2991,8 +2991,8 @@ packages:
     resolution: {integrity: sha512-UR+CY/0LZYgDZljXZb4m+E79hsL/751jlY0pPLu4Vujnf26vSvVqmpSKDJpgaSmTf+kAyj4UZYkGsH7/8UkRXA==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  oxlint-tsgolint@7.0.2008:
-    resolution: {integrity: sha512-QuRK+gdriCwpOs+1PGq6/aImEEEK+EClNptdVtI0y4bDOhJ0uH/v3noz+yPKe+DYOTdkej75/5f3ouOGP5EGrQ==}
+  oxlint-tsgolint@7.0.2009:
+    resolution: {integrity: sha512-KlIxq6cR8+O71Q9iUyFbkFat98FPfKwXMUIYXl91sdD2Cb4vBCDzviB9Yafk9OyUmYMGpqiDegn+aaGwHYCiog==}
     hasBin: true
 
   oxlint@1.94.0:
@@ -4169,22 +4169,22 @@ snapshots:
   '@oxfmt/binding-win32-x64-msvc@0.79.0':
     optional: true
 
-  '@oxlint-tsgolint/darwin-arm64@7.0.2008':
+  '@oxlint-tsgolint/darwin-arm64@7.0.2009':
     optional: true
 
-  '@oxlint-tsgolint/darwin-x64@7.0.2008':
+  '@oxlint-tsgolint/darwin-x64@7.0.2009':
     optional: true
 
-  '@oxlint-tsgolint/linux-arm64@7.0.2008':
+  '@oxlint-tsgolint/linux-arm64@7.0.2009':
     optional: true
 
-  '@oxlint-tsgolint/linux-x64@7.0.2008':
+  '@oxlint-tsgolint/linux-x64@7.0.2009':
     optional: true
 
-  '@oxlint-tsgolint/win32-arm64@7.0.2008':
+  '@oxlint-tsgolint/win32-arm64@7.0.2009':
     optional: true
 
-  '@oxlint-tsgolint/win32-x64@7.0.2008':
+  '@oxlint-tsgolint/win32-x64@7.0.2009':
     optional: true
 
   '@oxlint/binding-android-arm-eabi@1.94.0':
@@ -4515,7 +4515,7 @@ snapshots:
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
-  '@stylistic/eslint-plugin@6.0.1(eslint@10.15.0(supports-color@7.2.0))(oxlint@1.95.0(oxlint-tsgolint@7.0.2008)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1)))':
+  '@stylistic/eslint-plugin@6.0.1(eslint@10.15.0(supports-color@7.2.0))(oxlint@1.95.0(oxlint-tsgolint@7.0.2009)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)))':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.15.0(supports-color@7.2.0))
       '@typescript-eslint/types': 8.73.0
@@ -4524,7 +4524,7 @@ snapshots:
       picomatch: 4.0.7
     optionalDependencies:
       eslint: 10.15.0(supports-color@7.2.0)
-      oxlint: 1.95.0(oxlint-tsgolint@7.0.2008)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1))
+      oxlint: 1.95.0(oxlint-tsgolint@7.0.2009)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1))
 
   '@testing-library/dom@10.4.2':
     dependencies:
@@ -6176,7 +6176,7 @@ snapshots:
       type-check: 0.4.0
       word-wrap: 1.2.5
 
-  oxfmt@0.79.0(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1)):
+  oxfmt@0.79.0(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)):
     dependencies:
       tinypool: 2.2.0
     optionalDependencies:
@@ -6199,11 +6199,11 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.79.0
       '@oxfmt/binding-win32-ia32-msvc': 0.79.0
       '@oxfmt/binding-win32-x64-msvc': 0.79.0
-      vite-plus: 1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1)
+      vite-plus: 1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)
 
-  oxlint-config-decent@5.0.0(023cfca35e9a07b5280a3d742de98405):
+  oxlint-config-decent@5.0.0(3c183d1ca94a8aea6079cdc2bdbf02e4):
     dependencies:
-      '@stylistic/eslint-plugin': 6.0.1(eslint@10.15.0(supports-color@7.2.0))(oxlint@1.95.0(oxlint-tsgolint@7.0.2008)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1)))
+      '@stylistic/eslint-plugin': 6.0.1(eslint@10.15.0(supports-color@7.2.0))(oxlint@1.95.0(oxlint-tsgolint@7.0.2009)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)))
       '@typescript-eslint/eslint-plugin': 8.72.0(@typescript-eslint/parser@8.72.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(supports-color@7.2.0))(supports-color@7.2.0))(@typescript/typescript6@6.0.2)(eslint@10.15.0(supports-color@7.2.0))(supports-color@7.2.0)
       eslint: 10.15.0(supports-color@7.2.0)
       eslint-plugin-jsdoc: 65.5.6(@typescript/typescript6@6.0.2)(eslint@10.15.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@7.0.2)
@@ -6212,22 +6212,22 @@ snapshots:
       oxlint-plugin-eslint: 1.95.0
     optionalDependencies:
       '@vitest/eslint-plugin': 1.6.28(@typescript-eslint/eslint-plugin@8.72.0(@typescript-eslint/parser@8.72.0(@typescript/typescript6@6.0.2)(eslint@10.15.0(supports-color@7.2.0))(supports-color@7.2.0))(@typescript/typescript6@6.0.2)(eslint@10.15.0(supports-color@7.2.0))(supports-color@7.2.0))(@typescript/typescript6@6.0.2)(eslint@10.15.0(supports-color@7.2.0))(supports-color@7.2.0)(vitest@5.1.2)
-      oxlint: 1.95.0(oxlint-tsgolint@7.0.2008)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1))
-      oxlint-tsgolint: 7.0.2008
+      oxlint: 1.95.0(oxlint-tsgolint@7.0.2009)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1))
+      oxlint-tsgolint: 7.0.2009
       typescript: '@typescript/typescript6@6.0.2'
 
   oxlint-plugin-eslint@1.95.0: {}
 
-  oxlint-tsgolint@7.0.2008:
+  oxlint-tsgolint@7.0.2009:
     optionalDependencies:
-      '@oxlint-tsgolint/darwin-arm64': 7.0.2008
-      '@oxlint-tsgolint/darwin-x64': 7.0.2008
-      '@oxlint-tsgolint/linux-arm64': 7.0.2008
-      '@oxlint-tsgolint/linux-x64': 7.0.2008
-      '@oxlint-tsgolint/win32-arm64': 7.0.2008
-      '@oxlint-tsgolint/win32-x64': 7.0.2008
+      '@oxlint-tsgolint/darwin-arm64': 7.0.2009
+      '@oxlint-tsgolint/darwin-x64': 7.0.2009
+      '@oxlint-tsgolint/linux-arm64': 7.0.2009
+      '@oxlint-tsgolint/linux-x64': 7.0.2009
+      '@oxlint-tsgolint/win32-arm64': 7.0.2009
+      '@oxlint-tsgolint/win32-x64': 7.0.2009
 
-  oxlint@1.94.0(oxlint-tsgolint@7.0.2008)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1)):
+  oxlint@1.94.0(oxlint-tsgolint@7.0.2009)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)):
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.94.0
       '@oxlint/binding-android-arm64': 1.94.0
@@ -6248,10 +6248,10 @@ snapshots:
       '@oxlint/binding-win32-arm64-msvc': 1.94.0
       '@oxlint/binding-win32-ia32-msvc': 1.94.0
       '@oxlint/binding-win32-x64-msvc': 1.94.0
-      oxlint-tsgolint: 7.0.2008
-      vite-plus: 1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1)
+      oxlint-tsgolint: 7.0.2009
+      vite-plus: 1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)
 
-  oxlint@1.95.0(oxlint-tsgolint@7.0.2008)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1)):
+  oxlint@1.95.0(oxlint-tsgolint@7.0.2009)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)):
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.95.0
       '@oxlint/binding-android-arm64': 1.95.0
@@ -6272,8 +6272,8 @@ snapshots:
       '@oxlint/binding-win32-arm64-msvc': 1.95.0
       '@oxlint/binding-win32-ia32-msvc': 1.95.0
       '@oxlint/binding-win32-x64-msvc': 1.95.0
-      oxlint-tsgolint: 7.0.2008
-      vite-plus: 1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1)
+      oxlint-tsgolint: 7.0.2009
+      vite-plus: 1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)
 
   p-each-series@3.0.0: {}
 
@@ -6877,7 +6877,7 @@ snapshots:
 
   verkit@0.5.0: {}
 
-  vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1):
+  vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1):
     dependencies:
       '@oxc-project/runtime': 0.159.0
       '@oxc-project/types': 0.159.0
@@ -6889,8 +6889,8 @@ snapshots:
       '@vitest/snapshot': 5.1.1
       '@vitest/spy': 5.1.1
       '@vitest/utils': 5.1.1
-      oxfmt: 0.79.0(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1))
-      oxlint: 1.94.0(oxlint-tsgolint@7.0.2008)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2008)(yaml@2.9.1))
+      oxfmt: 0.79.0(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1))
+      oxlint: 1.94.0(oxlint-tsgolint@7.0.2009)(vite-plus@1.8.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1))
       tsrs: 7.1.0-beta.tsrs4
       vite: '@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(yaml@2.9.1)'
       vitest: 5.1.1(@types/node@26.6.5)(@vitest/browser-preview@5.1.1)(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.5)(@typescript/typescript6@6.0.2)(yaml@2.9.1))
