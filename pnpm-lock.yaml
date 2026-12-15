@@ -182,8 +182,8 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@semantic-release/commit-analyzer': 14.0.0-beta.5
-  '@semantic-release/release-notes-generator': 15.0.0-beta.4
+  '@semantic-release/commit-analyzer': 14.0.0-beta.6
+  '@semantic-release/release-notes-generator': 15.0.0-beta.5
 
 importers:
 
@@ -196,8 +196,8 @@ importers:
         specifier: 7.0.0
         version: 7.0.0(semantic-release@26.0.2(supports-color@7.2.0))
       '@semantic-release/commit-analyzer':
-        specifier: 14.0.0-beta.5
-        version: 14.0.0-beta.5(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)
+        specifier: 14.0.0-beta.6
+        version: 14.0.0-beta.6(@semantic-release/core@1.0.0(supports-color@7.2.0))(supports-color@7.2.0)
       '@semantic-release/git':
         specifier: 11.0.1
         version: 11.0.1(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)
@@ -208,8 +208,8 @@ importers:
         specifier: 13.2.0
         version: 13.2.0(semantic-release@26.0.2(supports-color@7.2.0))
       '@semantic-release/release-notes-generator':
-        specifier: 15.0.0-beta.4
-        version: 15.0.0-beta.4(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)
+        specifier: 15.0.0-beta.5
+        version: 15.0.0-beta.5(@semantic-release/core@1.0.0(supports-color@7.2.0))(supports-color@7.2.0)
       '@stylistic/eslint-plugin':
         specifier: 6.1.0
         version: 6.1.0(eslint@10.16.0(supports-color@7.2.0))(oxlint@1.97.0(oxlint-tsgolint@7.0.2009)(vite-plus@1.10.0(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(@vitest/ui@5.1.2)(oxlint-tsgolint@7.0.2009)(yaml@2.9.1)))
@@ -900,11 +900,11 @@ packages:
     peerDependencies:
       semantic-release: '>=20.1.0'
 
-  '@semantic-release/commit-analyzer@14.0.0-beta.5':
-    resolution: {integrity: sha512-fnmPi9LP8e1Ai0OhaF4ZdfNLlq2xJfxxKKvap/7GjRaPBGNmeTEC+1S3Q722DN+vO4yjSWUyaxmNJzRiiS21gw==}
+  '@semantic-release/commit-analyzer@14.0.0-beta.6':
+    resolution: {integrity: sha512-8/ErWcGeHThmKv0B8FUjDN8By4KZ2SQUPfViCa0noaRgqewubqJla9C880+U9b2wVkk5jWIe9OhFt0XGn+S7fg==}
     engines: {node: '>=26.13'}
     peerDependencies:
-      semantic-release: '>=20.1.0'
+      '@semantic-release/core': '>=1.0.0'
 
   '@semantic-release/core@1.0.0':
     resolution: {integrity: sha512-tHXmIcTO62N3Xed8dcNCdyIpirDnZAR/Y0sFXFR4+sSdegv7Ma/+tFMip2YwZ0T40Ng1rQ9CR/5GpxbQZ3/cYg==}
@@ -938,11 +938,11 @@ packages:
     peerDependencies:
       '@semantic-release/core': '>=1.0.0'
 
-  '@semantic-release/release-notes-generator@15.0.0-beta.4':
-    resolution: {integrity: sha512-LSyBUHHsrg+1MgzoXD4eBQGNBCBVCJfgFf2oU9L5pZ2B53Xhke6Apwp4IHIKiOONYEFnnzFmBdi5J0vEmipnig==}
+  '@semantic-release/release-notes-generator@15.0.0-beta.5':
+    resolution: {integrity: sha512-69EhUxVBcEQEIZhrNzzr8gLJxm3VGgYkk1J4xpYczb4gd4VEjlTx5B2qTQ5HzihTuIxLYBKTg0hg6WH2h09fJw==}
     engines: {node: '>=26.13'}
     peerDependencies:
-      semantic-release: '>=20.1.0'
+      '@semantic-release/core': '>=1.0.0'
 
   '@simple-libs/stream-utils@2.0.0':
     resolution: {integrity: sha512-fCTuZK4QBa+39Oz9l4OGfJfz+GpwCp3AqO7Zch3to99xHPgstVsRFpeQ8LNd2o1Gv8raL2mCFwiaHh7bFSp5DQ==}
@@ -4040,8 +4040,9 @@ snapshots:
       lodash-es: 4.18.1
       semantic-release: 26.0.2(supports-color@7.2.0)
 
-  '@semantic-release/commit-analyzer@14.0.0-beta.5(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@semantic-release/commit-analyzer@14.0.0-beta.6(@semantic-release/core@1.0.0(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
+      '@semantic-release/core': 1.0.0(supports-color@7.2.0)
       conventional-changelog-angular: 9.4.1
       conventional-changelog-conventionalcommits: 10.4.0
       conventional-commits-filter: 6.0.1
@@ -4050,13 +4051,12 @@ snapshots:
       import-from-esm: 2.0.0(supports-color@7.2.0)
       lodash-es: 4.18.1
       micromatch: 4.0.8
-      semantic-release: 26.0.2(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@semantic-release/core@1.0.0(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@semantic-release/core@1.0.0(supports-color@7.2.0)':
     dependencies:
-      '@semantic-release/commit-analyzer': 14.0.0-beta.5(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)
+      '@semantic-release/commit-analyzer': 14.0.0-beta.6(@semantic-release/core@1.0.0(supports-color@7.2.0))(supports-color@7.2.0)
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.1.0
       cosmiconfig: 10.0.1
@@ -4078,7 +4078,6 @@ snapshots:
       semver: 7.8.6
       signale: 1.4.0
     transitivePeerDependencies:
-      - semantic-release
       - supports-color
 
   '@semantic-release/error@4.0.0': {}
@@ -4140,10 +4139,10 @@ snapshots:
       semver: 7.8.6
       tempy: 3.2.0
 
-  '@semantic-release/npm@14.0.0-beta.4(@semantic-release/core@1.0.0(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0))':
+  '@semantic-release/npm@14.0.0-beta.4(@semantic-release/core@1.0.0(supports-color@7.2.0))':
     dependencies:
       '@actions/core': 3.0.1
-      '@semantic-release/core': 1.0.0(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)
+      '@semantic-release/core': 1.0.0(supports-color@7.2.0)
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.1.0
       env-ci: 11.2.0
@@ -4159,8 +4158,9 @@ snapshots:
       semver: 7.8.6
       tempy: 3.2.0
 
-  '@semantic-release/release-notes-generator@15.0.0-beta.4(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@semantic-release/release-notes-generator@15.0.0-beta.5(@semantic-release/core@1.0.0(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
+      '@semantic-release/core': 1.0.0(supports-color@7.2.0)
       conventional-changelog-angular: 9.4.1
       conventional-changelog-conventionalcommits: 10.4.0
       conventional-changelog-writer: 9.3.0
@@ -4170,7 +4170,6 @@ snapshots:
       import-from-esm: 2.0.0(supports-color@7.2.0)
       lodash-es: 4.18.1
       read-package-up: 11.0.0
-      semantic-release: 26.0.2(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -6138,11 +6137,11 @@ snapshots:
 
   semantic-release@26.0.2(supports-color@7.2.0):
     dependencies:
-      '@semantic-release/commit-analyzer': 14.0.0-beta.5(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)
-      '@semantic-release/core': 1.0.0(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)
+      '@semantic-release/commit-analyzer': 14.0.0-beta.6(@semantic-release/core@1.0.0(supports-color@7.2.0))(supports-color@7.2.0)
+      '@semantic-release/core': 1.0.0(supports-color@7.2.0)
       '@semantic-release/github': 12.0.11(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)
-      '@semantic-release/npm': 14.0.0-beta.4(@semantic-release/core@1.0.0(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0))
-      '@semantic-release/release-notes-generator': 15.0.0-beta.4(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)
+      '@semantic-release/npm': 14.0.0-beta.4(@semantic-release/core@1.0.0(supports-color@7.2.0))
+      '@semantic-release/release-notes-generator': 15.0.0-beta.5(@semantic-release/core@1.0.0(supports-color@7.2.0))(supports-color@7.2.0)
       debug: 4.4.3(supports-color@7.2.0)
       execa: 10.2.1
       find-versions: 6.0.0
