@@ -23,7 +23,7 @@ jobs:
 
     services:
       postgres:
-        image: postgres@sha256:d11f64f5fe04413b7d4bf43d18aca59096bc6150926f310ee2b2dea9cfea8ba3
+        image: postgres@sha256:20b384dbfbfa8097f8714aac02995252948d22b8592121637f3dac525d031752
         env:
           POSTGRES_PASSWORD: postgres
         # Set health checks to wait until postgres has started
