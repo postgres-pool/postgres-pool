@@ -69,7 +69,7 @@
     "@stylistic/eslint-plugin": "6.1.0",
     "@types/node": ">=22",
     "@types/pg": "8.23.1",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "@vitest/eslint-plugin": "1.6.28",
     "conventional-changelog-conventionalcommits": "10.4.0",
     "eslint": "10.17.0",
